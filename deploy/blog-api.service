@@ -1,0 +1,12 @@
+[Unit]
+Description=Blog Backend API
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/var/www/blog
+ExecStart=/usr/bin/python3 /var/www/blog/backend_api.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
